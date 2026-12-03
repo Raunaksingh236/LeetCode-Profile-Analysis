@@ -1,0 +1,106 @@
+{
+  "total_problems": 3511,
+  "difficulty_distribution": {
+    "Medium": 1821,
+    "Easy": 871,
+    "Hard": 819
+  },
+  "category_distribution": {
+    "Algorithms": 3112,
+    "Database": 304,
+    "JavaScript": 67,
+    "pandas": 15,
+    "Concurrency": 9,
+    "Shell": 4
+  },
+  "mean_acceptance_by_difficulty": {
+    "Easy": 67.62,
+    "Hard": 45.17,
+    "Medium": 55.88
+  },
+  "free_problems": 2800,
+  "paid_only_problems": 711,
+  "unique_topic_tags": 71,
+  "top_20_topics": [
+    {
+      "topic": "Array",
+      "count": 1882
+    },
+    {
+      "topic": "String",
+      "count": 780
+    },
+    {
+      "topic": "Hash Table",
+      "count": 686
+    },
+    {
+      "topic": "Dynamic Programming",
+      "count": 576
+    },
+    {
+      "topic": "Math",
+      "count": 567
+    },
+    {
+      "topic": "Sorting",
+      "count": 445
+    },
+    {
+      "topic": "Greedy",
+      "count": 409
+    },
+    {
+      "topic": "Depth-First Search",
+      "count": 315
+    },
+    {
+      "topic": "Binary Search",
+      "count": 304
+    },
+    {
+      "topic": "Database",
+      "count": 302
+    },
+    {
+      "topic": "Matrix",
+      "count": 250
+    },
+    {
+      "topic": "Tree",
+      "count": 241
+    },
+    {
+      "topic": "Breadth-First Search",
+      "count": 241
+    },
+    {
+      "topic": "Bit Manipulation",
+      "count": 234
+    },
+    {
+      "topic": "Two Pointers",
+      "count": 217
+    },
+    {
+      "topic": "Prefix Sum",
+      "count": 200
+    },
+    {
+      "topic": "Heap (Priority Queue)",
+      "count": 194
+    },
+    {
+      "topic": "Simulation",
+      "count": 177
+    },
+    {
+      "topic": "Binary Tree",
+      "count": 176
+    },
+    {
+      "topic": "Stack",
+      "count": 167
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "selected_classifier": "MultinomialLogisticRegression",
+  "selected_regressor": "RandomForestRegressor",
+  "cv_folds": 5,
+  "n_samples_total": 600,
+  "n_samples_train": 480,
+  "n_samples_test": 120,
+  "feature_columns": [
+    "easy_solved",
+    "medium_solved",
+    "hard_solved",
+    "total_solved",
+    "acceptance_rate",
+    "contest_rating",
+    "contests_attended",
+    "streak_days",
+    "active_days_last_year",
+    "topics_covered",
+    "weighted_problem_score",
+    "medium_hard_ratio",
+    "hard_ratio",
+    "difficulty_balance_score",
+    "catalog_completion_ratio",
+    "easy_completion_ratio",
+    "medium_completion_ratio",
+    "hard_completion_ratio",
+    "consistency_index",
+    "contest_performance_score",
+    "topic_coverage_ratio",
+    "acceptance_efficiency"
+  ],
+  "classes": [
+    "Needs Improvement",
+    "Developing",
+    "Interview Ready",
+    "Placement Ready"
+  ],
+  "classifier_cv_metrics": {
+    "RandomForestClassifier": {
+      "cv_accuracy_mean": 0.9436,
+      "cv_macro_f1_mean": 0.9336
+    },
+    "MultinomialLogisticRegression": {
+      "cv_accuracy_mean": 0.9313,
+      "cv_macro_f1_mean": 0.9209
+    }
+  },
+  "classifier_test_metrics": {
+    "RandomForestClassifier": {
+      "accuracy": 0.9417,
+      "macro_f1": 0.9273,
+      "per_class": {
+        "Needs Improvement": {
+          "precision": 0.9792,
+          "recall": 1.0,
+          "f1_score": 0.9895,
+          "support": 47
+        },
+        "Developing": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1_score": 0.8571,
+          "support": 20
+        },
+        "Interview Ready": {
+          "precision": 0.8529,
+          "recall": 0.9667,
+          "f1_score": 0.9062,
+          "support": 30
+        },
+        "Placement Ready": {
+          "precision": 0.9565,
+          "recall": 0.9565,
+          "f1_score": 0.9565,
+          "support": 23
+        }
+      },
+      "labels": [
+        "Needs Improvement",
+        "Developing",
+        "Interview Ready",
+        "Placement Ready"
+      ],
+      "confusion_matrix": [
+        [
+          47,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          15,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          29,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          22
+        ]
+      ]
+    },
+    "MultinomialLogisticRegression": {
+      "accuracy": 0.9417,
+      "macro_f1": 0.9292,
+      "per_class": {
+        "Needs Improvement": {
+          "precision": 1.0,
+          "recall": 0.9787,
+          "f1_score": 0.9892,
+          "support": 47
+        },
+        "Developing": {
+          "precision": 0.9412,
+          "recall": 0.8,
+          "f1_score": 0.8649,
+          "support": 20
+        },
+        "Interview Ready": {
+          "precision": 0.8529,
+          "recall": 0.9667,
+          "f1_score": 0.9062,
+          "support": 30
+        },
+        "Placement Ready": {
+          "precision": 0.9565,
+          "recall": 0.9565,
+          "f1_score": 0.9565,
+          "support": 23
+        }
+      },
+      "labels": [
+        "Needs Improvement",
+        "Developing",
+        "Interview Ready",
+        "Placement Ready"
+      ],
+      "confusion_matrix": [
+        [
+          46,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          29,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          22
+        ]
+      ]
+    }
+  },
+  "regressor_cv_metrics": {
+    "RandomForestRegressor": {
+      "cv_rmse_mean": 1.7536,
+      "cv_r2_mean": 0.9952
+    },
+    "RidgeRegressor": {
+      "cv_rmse_mean": 2.2065,
+      "cv_r2_mean": 0.9925
+    }
+  },
+  "regressor_test_metrics": {
+    "RandomForestRegressor": {
+      "rmse": 1.9027,
+      "mae": 1.5388,
+      "r2_score": 0.9944
+    },
+    "RidgeRegressor": {
+      "rmse": 2.1997,
+      "mae": 1.6869,
+      "r2_score": 0.9926
+    }
+  },
+  "feature_importances": {
+    "medium_solved": 0.1483,
+    "catalog_completion_ratio": 0.129,
+    "consistency_index": 0.1036,
+    "hard_completion_ratio": 0.0971,
+    "total_solved": 0.0959,
+    "weighted_problem_score": 0.0818,
+    "topics_covered": 0.0787,
+    "contest_performance_score": 0.0671,
+    "medium_completion_ratio": 0.0624,
+    "hard_solved": 0.0582,
+    "contest_rating": 0.0389,
+    "topic_coverage_ratio": 0.0253,
+    "streak_days": 0.004,
+    "active_days_last_year": 0.0023,
+    "difficulty_balance_score": 0.0018,
+    "medium_hard_ratio": 0.0017,
+    "hard_ratio": 0.0013,
+    "contests_attended": 0.0007,
+    "easy_solved": 0.0006,
+    "easy_completion_ratio": 0.0005,
+    "acceptance_rate": 0.0004,
+    "acceptance_efficiency": 0.0003
+  }
+}
